@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "7.3.0"
+  version: "7.4.0"
 
 package:
   name: social-auth-core
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/s/social-auth-core/social_auth_core-${{ version }}.tar.gz
-  sha256: 5d6bde370388da6db6332945d36d37ad7897ce238807cdb2e3d6f8a63873f8ce
+  sha256: 6c0d0f7bc86d77ff45f3510c09e900d720ca4409665092d7a7677e3c4bed16de
 
 build:
   number: 0
